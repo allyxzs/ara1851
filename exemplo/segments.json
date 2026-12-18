@@ -1,0 +1,37 @@
+{
+  "battery_percent": 82,
+  "range_km_full": 45,
+  "helmet": true,
+  "night": false,
+  "rain": true,
+  "segments": [
+    {
+      "label": "Home to metro",
+      "km": 2.4,
+      "mode": "scooter",
+      "per_minute": 0.75,
+      "unlock": 3.0
+    },
+    {
+      "label": "Park crossing",
+      "km": 3.8,
+      "mode": "bike",
+      "per_minute": 0.25,
+      "unlock": 2.0
+    },
+    {
+      "label": "Riverside lane",
+      "km": 6.5,
+      "mode": "scooter",
+      "per_minute": 0.75,
+      "unlock": 3.0
+    },
+    {
+      "label": "Last blocks",
+      "km": 1.2,
+      "mode": "bike",
+      "per_minute": 0.25,
+      "unlock": 2.0
+    }
+  ]
+}
