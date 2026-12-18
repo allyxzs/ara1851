@@ -1,0 +1,18 @@
+[package]
+name = "ara1851"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1851 Scooter and Micromobility Planner - local micromobility planner, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1851"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1851"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
